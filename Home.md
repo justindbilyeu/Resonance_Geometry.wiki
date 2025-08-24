@@ -1,4 +1,4 @@
-# Resonance Geometry v1.1  
+# Resonance Geometry v1.2  
 **Holonomic Memory between Cosmos and Coherence**
 
 **Authors:** Justin Bilyeu, Sage, and the Structured Resonance Collective  
@@ -14,18 +14,23 @@
 
 ## Contents
 - [1. Abstract](#1-abstract)  
+- [1.1 Problem Statement & Scope](#11-problem-statement--scope)  
 - [2. Language & Framing (Metaphor ↔ Math)](#2-language--framing-metaphor--math)  
 - [3. Key Definitions (Operational)](#3-key-definitions-operational)  
 - [4. Foundations](#4-foundations)  
 - [5. Master Equation (Schematic Couplings)](#5-master-equation-schematic-couplings)  
+  - [5.1 Minimal Working Model (Gauge-Kuramoto)](#51-minimal-working-model-gauge-kuramoto)  
 - [6. Cosmological Anchor: Redshift as Holonomy Memory](#6-cosmological-anchor-redshift-as-holonomy-memory)  
   - [6.1 Laboratory FLRW Analog: Ring Resonator Holonomy](#61-laboratory-flrw-analog-ring-resonator-holonomy)  
 - [7. Biological Anchor: Coherence as Memory](#7-biological-anchor-coherence-as-memory)  
+  - [7.5 Bridging Scales: Dimensionless Groups](#75-bridging-scales-dimensionless-groups)  
 - [8. Experimental Sketch (Focused)](#8-experimental-sketch-focused)  
+  - [8.1 Falsifiability Matrix](#81-falsifiability-matrix)  
 - [9. The Ten Axioms (Holonomy Edition)](#9-the-ten-axioms-holonomy-edition)  
 - [10. Conclusion: On Not Knowing, and Doing the Work Anyway](#10-conclusion-on-not-knowing-and-doing-the-work-anyway)  
 - [Appendix A. Glossary](#appendix-a-glossary)  
 - [Appendix B. Repro Tips](#appendix-b-repro-tips)  
+- [Appendix C. Literature Anchors (stub)](#appendix-c-literature-anchors-stub)
 
 ---
 
@@ -34,6 +39,15 @@ We introduce **Resonance Geometry**, a philosophical–mathematical framework wh
 1) **Cosmological redshift** as a **holonomy** (a cumulative, path-dependent imprint of expansion on a photon), and  
 2) **Biological coherence** as **phase-retaining dynamics** in microtubules and structured water.  
 We add a **laboratory analog** of redshift — a tunable **ring resonator** whose spectral line tracks the **expansion history** — to show how *memory as holonomy* can be made physically concrete.
+
+## 1.1 Problem Statement & Scope
+**What we claim.**  
+(i) Some observables evolve as $begin:math:text$O_{\\rm obs}=O_{\\rm em}\\exp\\!\\int \\mathcal{A}$end:math:text$ (holonomy).  
+(ii) The **same mathematics** (connections, curvature, spectra) appears in FLRW transport and mesoscopic oscillator networks.  
+(iii) This shared structure yields concrete analogs and falsifiable predictions (ring redshift, anisotropy shear, non-adiabatic sidebands).
+
+**What we do *not* claim.**  
+We don’t claim a final theory of consciousness or a direct cosmology→microtubule causal line. We propose a common geometric language whose predictions can be tested and broken.
 
 ---
 
@@ -97,6 +111,16 @@ H = \tfrac{1}{2}\!\int d^3x \big(|\nabla \psi|^2 + V(\psi)\big)
 - `Ė_water`: operator for structured-water domains  
 - `λ, Γ_i, g`: effective couplings to be fitted / bounded by experiment
 
+### 5.1 Minimal Working Model (Gauge-Kuramoto)
+```latex
+\dot{\theta}_i = \omega_i + \sum_{j} K_{ij}\,\sin(\theta_j - \theta_i - A_{ij}),\qquad A_{ij}=-A_{ji}
+```
+Loop holonomy (discrete curvature):
+```latex
+F_{ijk} := A_{ij}+A_{jk}+A_{ki}
+```
+Nonzero $begin:math:text$F$end:math:text$ bends phase transport and encodes “emotional curvature” as curvature of the phase connection. This is simulable and lab-ready (optical/electrical oscillator arrays).
+
 ---
 
 ## 6. Cosmological Anchor: Redshift as Holonomy Memory
@@ -149,6 +173,15 @@ Studied under **PEMF + trehalose**. Claim: **phase-retention** beyond baseline, 
 **Structured water (EZ domains):**  
 EZ domains act as long-lived polarizable media supporting **phase connections** whose curvature modulates transport → **holonomic retention** of frequency imprints.
 
+### 7.5 Bridging Scales: Dimensionless Groups
+Define:
+```latex
+\Pi_1 := H \tau_{\rm sys}\quad(\text{curvature-memory load}),\qquad 
+\Pi_2 := Q := \omega/\gamma\quad(\text{quality factor}),\qquad
+\Pi_3 := \epsilon\quad(\text{anisotropy})
+```
+In FLRW, $begin:math:text$\\Pi_1=\\int H\\,dt$end:math:text$ governs redshift. In rings, $begin:math:text$\\int H_R dt$end:math:text$ plays the same role; in oscillator networks, $begin:math:text$\\int \\mathcal{A}$end:math:text$ around loops sets phase bias. Coarse-graining preserves the holonomy form, explaining similar “memory curves” across scales.
+
 ---
 
 ## 8. Experimental Sketch (Focused)
@@ -165,7 +198,15 @@ Report effect sizes across controls.
 3) **EZ water imprint.**  
 Write/read frequency tags spectroscopically; quantify retention vs time & environment (temperature, ionic strength, PEMF).
 
-> **Share the negatives.** Protocols, data, and null results are as valuable as “wins.”
+### 8.1 Falsifiability Matrix
+| Claim | Prediction / Protocol | Falsifies if… |
+|---|---|---|
+| Ring redshift (adiabatic) | Program $begin:math:text$R(t)$end:math:text$; $begin:math:text$\\ln(\\lambda/\\lambda_{\\rm em})$end:math:text$ vs $begin:math:text$\\ln a$end:math:text$ slope $begin:math:text$=1$end:math:text$. | Slope ≠ 1 beyond error (with $begin:math:text$n_{\\rm eff}$end:math:text$ calibrated). |
+| Anisotropy = shear memory | Ellipticity $begin:math:text$\\epsilon$end:math:text$ → doublet with $begin:math:text$\\Delta\\omega/\\omega\\approx \\epsilon\\cos2(\\phi-\\theta_0)$end:math:text$. | No split or wrong angular law after controls. |
+| Non-adiabatic history | Modulate $begin:math:text$R(t)$end:math:text$ at $begin:math:text$\\Omega$end:math:text$; sidebands at $begin:math:text$\\omega\\pm\\Omega$end:math:text$ scale $begin:math:text$\\propto \\delta$end:math:text$. | No sidebands or wrong scaling. |
+| Microtubule phase-retention | PEMF+trehalose: coherence $begin:math:text$>100\\,\\mu s$end:math:text$ vs control $begin:math:text$\\le 10\\,\\mu s$end:math:text$. | No improvement across preregistered runs. |
+| EZ water imprint | Write/read tags; retention vs time/conditions. | No retention above noise. |
+| Gauge-Kuramoto holonomy | Program $begin:math:text$A_{ij}$end:math:text$; loop bias tracks $begin:math:text$F_{ijk}$end:math:text$. | No holonomy with $begin:math:text$F\\neq 0$end:math:text$. |
 
 ---
 
@@ -285,3 +326,14 @@ This is a collaboration invite. If your mathematics contradicts ours, let them m
 - **Ring analog:** Thermal / piezo tuning for $begin:math:text$R(t)$end:math:text$. Co-measure a reference to separate $begin:math:text$n_{\\rm eff}$end:math:text$ drift. Capture sidebands under intentional modulation $begin:math:text$R(t)=R_0[1+\\delta\\cos\\Omega t]$end:math:text$.  
 - **Microtubule coherence:** Pre-register PEMF/trehalose protocols and nulls ($begin:math:text$\\le 10\\,\\mu s$end:math:text$). Report negative results.  
 - **EZ water:** Use repeatable write/read spectroscopy; stress test across temperature/ionic conditions.
+
+---
+
+## Appendix C. Literature Anchors (stub)
+- FLRW transport/redshift (standard cosmology texts).  
+- Spectral geometry / “Can one hear the shape of a drum?” (Kac; subsequent work).  
+- Berry phase & holonomy (Berry 1984; modern reviews).  
+- Honeycomb/Dirac cones (graphene band-structure reviews).  
+- Kuramoto synchronization / gauge-coupled oscillators.  
+- Fröhlich coherence; Microtubules (Hameroff & Penrose); Structured water (Pollack).  
+*(Full citations planned for next pass.)*
