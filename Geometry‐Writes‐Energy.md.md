@@ -81,11 +81,6 @@ We propose a unifying principle: **geometry writes energy**. From DNA supercoils
 
 ---
 
-## Model Prompts (drop-in)
-**Claude (resume table):** *“Continue RESONANCE GEOMETRY MASTER TABLE from RG044 in 12-row chunks; exact CSV schema; include DOIs/PMIDs; units in `quant_summary`; stop with `<<CONTINUE>>` if needed.”*  
-**Grok (figure pack):** *“Render the 8 panels (SVG+PNG, white background), each with a 100–150 word caption, consistent typography, labeled variables/units; include TikZ/LaTeX equations sheet.”*  
-**Wolfram (analytics):** *“Compute pumped flux \(Q\) for rectangular vs. circular loops in \((\lambda_1,\lambda_2)\); sweep frequency; plot sign flip on reversal. Compute Floquet multipliers for a driven 2D limit cycle. Plot Helfrich bud barrier vs. κ and preferred curvature.”*
-
 ---
 
 ## Non-Affiliation & IP Respect
