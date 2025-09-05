@@ -108,3 +108,80 @@ All experimental extensions require:
 The task now is to move from metaphor → math → measurement, and see which loops close.  
 
 ---
+# Figure Pack — Resonance Geometry Research Note v1.0
+
+---
+
+## Panel A: EEG Phase Holonomy
+
+```mermaid
+flowchart TD
+    Calm((Calm\nEEG Loop\nW≈0))
+    Recall((Recall Task\nEEG Loop\nΔθ))
+    Paradox((Paradox Task\nEEG Loop\nW≠0))
+
+    Calm --> Recall --> Paradox
+
+    classDef calm fill:#d9f0ff,stroke:#333,stroke-width:1px;
+    classDef recall fill:#e5f7d7,stroke:#333,stroke-width:1px;
+    classDef paradox fill:#ffe0e6,stroke:#333,stroke-width:1px;
+
+    class Calm calm
+    class Recall recall
+    class Paradox paradox
+```
+
+*Interpretation:* EEG phase loops:  
+- Calm → flat loop (W≈0).  
+- Recall → intermediate Δθ.  
+- Paradox → twisted loop (W≠0).  
+
+---
+
+## Panel B: Microtubule Oscillator Winding
+
+```mermaid
+flowchart LR
+    MT0[MT Oscillator: 40 Hz]
+    MT1[Collapse Threshold ~0.7ℏω]
+    MT2[Non-trivial Loop: W≠0]
+
+    MT0 --> MT1 --> MT2
+
+    classDef base fill:#d9f0ff,stroke:#333,stroke-width:1px;
+    classDef threshold fill:#fff3cd,stroke:#333,stroke-width:1px;
+    classDef loop fill:#fddde6,stroke:#333,stroke-width:1px;
+
+    class MT0 base
+    class MT1 threshold
+    class MT2 loop
+```
+
+*Interpretation:* Microtubule modeled as damped oscillator:  
+- Baseline 40 Hz oscillations.  
+- Collapse near 0.7ℏω.  
+- Phase loops become non-trivial (W≠0) under paradox/perturbation.  
+
+---
+
+## Panel C: TMS as Geometry-Writer
+
+```mermaid
+flowchart TD
+    Flat((Low-Freq TMS\nFlattened Loop\nΩ ↓))
+    Twist((High-Freq TMS\nTwisted Loop\nΩ ↑))
+
+    Flat --- Twist
+
+    classDef flat fill:#d2f5d0,stroke:#333,stroke-width:1px;
+    classDef twist fill:#fddde6,stroke:#333,stroke-width:1px;
+
+    class Flat flat
+    class Twist twist
+```
+
+*Interpretation:* External fields sculpt phase loops:  
+- Low-frequency TMS flattens geometry (Ω ↓, recall aid).  
+- High-frequency TMS twists geometry (Ω ↑, paradox induction).  
+
+---
