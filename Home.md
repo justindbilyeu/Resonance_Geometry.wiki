@@ -1,5 +1,3 @@
-Here’s a drop-in rewrite you can paste over the wiki home. I’ve kept our voice and the holonomy vibe, but centered the repo’s testable core (Geometric Plasticity) with clear lanes for speculation.
-
 # Resonance Geometry v2.0  
 **Signal ⟷ Structure Co-evolution**
 
