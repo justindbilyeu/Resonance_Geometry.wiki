@@ -141,7 +141,7 @@ pytest -q
 
 
 ⸻
-
+‘’’
 8. Scope & non-claims
 	•	We do not claim a finished theory of consciousness.
 	•	We do claim a testable information-theoretic adaptation principle with specific signatures.
