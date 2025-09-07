@@ -1,6 +1,6 @@
 # Geometric Plasticity: An Active Adaptation Principle for Quantum Darwinism
 **Status:** Draft for Comment & Collaboration  
-**Authors:** [Your Names & Affiliations]  
+**Authors:** [Justin, Sage]  
 **Date:** [YYYY-MM-DD]  
 **Keywords:** geometric plasticity, quantum Darwinism, mutual information, redundancy, adaptive networks
 
