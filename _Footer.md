@@ -1,3 +1,7 @@
 ---
 
-<sub><strong>Resonance Geometry — v1.2 (2025-08-24)</strong> — Changes: added Problem Statement & Scope; Minimal Working Model (Gauge–Kuramoto) with discrete holonomy $begin:math:text$F_{ijk}$end:math:text$; Bridging Scales ($begin:math:text$\\Pi_1,\\Pi_2,\\Pi_3$end:math:text$); Falsifiability Matrix; ring analog details (index drift, anisotropy, sidebands); tone tightened. v1.0 preserved via repo tag.</sub>
+> **Resonance Geometry Wiki**  
+> *How information flow sculpts structure.*  
+> Built in open collaboration: human + AI, skepticism + wonder.  
+> 
+> 🔗 [Home](./) · [Mathematical Framework](./Mathematical-Framework) · [Experimental Protocols](./Experimental-Protocols) · [Limitations & Open Questions](./Limitations-and-Open-Questions) · [Origins & Philosophy](./Origins-&-Philosophy)
