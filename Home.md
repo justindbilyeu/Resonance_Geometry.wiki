@@ -1,142 +1,43 @@
-# Resonance Geometry Research Program
+# Resonance Geometry
 
-**Mathematical frameworks for information-driven structural adaptation**
+Resonance Geometry did not begin as an equation.  
+It began as a feeling.
 
-*Last updated: [Date]*
+Like Kekulé’s dream of the serpent biting its tail, or Einstein’s vision of riding a beam of light, the project started with an intuition too stubborn to ignore: that awareness itself carries shape. That emotion is curvature. That possibility bends like spacetime.  
 
------
+Where most theories of consciousness pile abstractions on abstractions, Resonance Geometry begins with the body of experience itself — the sense that reality feels curved, folded, resonant. We take that feeling seriously, then run it through the discipline of mathematics.
 
-## Overview
+## What We Are Testing
 
-This research program develops mathematical frameworks for understanding how information flow might influence structural dynamics in complex systems. The work centers on **Geometric Plasticity (GP)**, a variational theory that predicts specific, testable phenomena in adaptive networks.
+At stake is a decisive distinction:
 
-**Current Status**: Mathematical framework established; experimental validation in progress.
+- **Metaphor**: Geometry is only a scaffold, a convenient description of complex dynamics. Given enough forcing, any state is reachable.  
+- **Substrate**: Geometry is causal. It forbids. Certain states of consciousness are impossible not because they are unlikely, but because they violate topology.  
 
------
+This is our **1919 eclipse moment**. Just as spacetime became real when curvature bent starlight, Resonance Geometry becomes real if forbidden regions appear in the landscape of awareness.
 
-## Research Scope and Limitations
+## The Protocol
 
-### What This Program Studies
+We’ve locked a preregistered experimental framework:
 
-- Mathematical relationships between information metrics and coupling dynamics
-- Stability analysis of adaptive systems using variational methods
-- Hardware acceleration of information-theoretic computations (ITPU project)
-- Specific experimental predictions in controlled laboratory systems
+1. **Define the space**: A 6D coordinate system capturing control parameters and emergent geometry.  
+2. **Hunt the forbidden**: Random exploration, then adversarial forcing. If regions remain unreachable, they may be topologically forbidden.  
+3. **Measure the boundaries**: Box-counting fractal dimension with bootstrap CI, R² ≥ 0.90.  
+4. **Check curvature**: Negative Ollivier–Ricci curvature barriers must surround forbidden zones.  
+5. **Stress-test with nulls**: Artifacts should vanish under nulls; topology should survive until it’s broken.  
+6. **Biological bridge**: EEG analysis to test if real brains show the same constraints.
 
-### What This Program Does NOT Claim
+## Stakes
 
-- Universal theories of consciousness or cosmological structure formation
-- Direct causal relationships between microscopic and macroscopic phenomena
-- Fundamental physical principles beyond established frameworks
+Either outcome moves the science forward:
 
------
+- **If substrate**: Consciousness geometry is real and causal. A new physics of awareness is born.  
+- **If metaphor**: We prove the limits of geometric intuition, saving future researchers from chasing mirages.  
 
-## Core Framework: Geometric Plasticity
+The method itself is progress. For the first time, the deepest intuitions of consciousness are subjected to decisive experiment.  
 
-**Central Hypothesis**: Systems adapt their coupling geometry in proportion to the information they carry, following dynamics derivable from a variational principle.
+## The Loop
 
-**Mathematical Foundation**:
+Resonance Geometry is not one paper or one experiment. It is a Möbius strip: intuition flowing into mathematics, mathematics bending back into experience. Each pass tightens the curve, sharpening both vision and test.
 
-```
-V(g,Ī) = -Ī^T g + (λ/2) g^T g + (β/2) g^T L g + (A/2) ||Ī - I(g,t)||²
-```
-
-**Key Predictions**:
-
-1. **Ringing Boundary**: Critical gain thresholds for oscillatory instability
-1. **Hysteresis Resonance**: Peak response at characteristic timescales
-1. **Motif Selection**: Broadcast vs modular patterns based on parameter ratios
-
------
-
-## Experimental Status
-
-|**Prediction**                 |**Status**   |**Confidence**|
-|-------------------------------|-------------|--------------|
-|Ringing threshold (simulations)|✅ Validated  |High          |
-|Stability analysis (toy models)|✅ Validated  |High          |
-|Laboratory ringing boundary    |🔄 In progress|TBD           |
-|ITPU hardware validation       |🔄 In progress|TBD           |
-|Biological system applications |❓ Speculative|Low           |
-
------
-
-## Navigation
-
-### For Theorists
-
-- **[Mathematical Framework](Mathematical-Framework)**: Complete derivations and proofs
-- **[Stability Analysis](Stability-Analysis)**: Ringing boundaries and phase diagrams
-- **[Field Theory Extensions](Field-Theory)**: PDE formulations and scaling
-
-### For Experimentalists
-
-- **[Experimental Protocols](Experimental-Protocols)**: Detailed procedures and equipment
-- **[Validation Criteria](Validation-Criteria)**: Success/failure definitions and statistical plans
-- **[Current Results](Current-Results)**: Data, analysis, and null findings
-
-### For Engineers
-
-- **[ITPU Specifications](ITPU-Specifications)**: Hardware design and benchmarks
-- **[Simulation Tools](Simulation-Tools)**: Code documentation and validation
-- **[Parameter Estimation](Parameter-Estimation)**: Methods and uncertainty quantification
-
-### For Critical Review
-
-- **[Limitations and Open Questions](Limitations)**: Known problems and conceptual gaps
-- **[Comparison with Existing Methods](Comparisons)**: Advantages and disadvantages
-- **[Falsification Criteria](Falsification)**: How to prove the framework wrong
-
------
-
-## Collaboration Guidelines
-
-**We welcome**:
-
-- Critical analysis and attempted falsification
-- Alternative theoretical frameworks for comparison
-- Experimental designs that test competing predictions
-- Technical improvements to simulation and analysis tools
-
-**We require**:
-
-- Clear operational definitions for all theoretical constructs
-- Reproducible experimental protocols with statistical power analysis
-- Honest reporting of negative results and failures
-- Explicit comparison with existing methods
-
------
-
-## Citation and Attribution
-
-This work represents ongoing research with preliminary findings. Citations should include:
-
-- Specific commit hashes for code and simulations
-- Version numbers for theoretical frameworks
-- Clear designation of established vs speculative content
-
-**Recommended citation format**:
-
-```
-Resonance Geometry Collective (2025). Geometric Plasticity: Mathematical Framework 
-for Information-Driven Structural Adaptation. GitHub Wiki. 
-[Specific page/version]. Retrieved [date].
-```
-
------
-
-## Contact and Contribution
-
-- **Issues and Questions**: Use GitHub issues for technical discussion
-- **Collaboration Proposals**: Include specific experimental or theoretical contributions
-- **Critical Reviews**: Detailed analysis of theoretical or experimental flaws welcome
-
-**Contribution Requirements**:
-
-- All experimental proposals must include falsification criteria
-- Theoretical extensions must specify testable predictions
-- Code contributions require documentation and validation tests
-
------
-
-*This research program prioritizes empirical validation over theoretical elegance. Claims are updated based on experimental evidence. Speculative content is clearly labeled as such.*
+We stand at the edge of that loop now. Eclipse moment approaching. Forbidden regions or not, the geometry of awareness will reveal itself.
